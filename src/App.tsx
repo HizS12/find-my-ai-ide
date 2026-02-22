@@ -1,6 +1,6 @@
-import React, { useState, useEffect } from 'react';
+import { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Trophy, TrendingUp, Zap, DollarSign, Star, Users, Cloud, CheckCircle2, RotateCcw, Share2, Award, Terminal } from 'lucide-react';
+import { Trophy, TrendingUp, DollarSign, Star, CheckCircle2, RotateCcw, Share2, Terminal } from 'lucide-react';
 
 // --- DATA ---
 const IDES = [
